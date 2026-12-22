@@ -347,5 +347,3 @@ library("vcd")
 mosaic(tab, shade = TRUE, 
        labeling_args = list(rot_labels = 0, just_labels = c("center", "right"), 
          pos_varnames = c("left", "right"), rot_varnames = 0))
-
-
